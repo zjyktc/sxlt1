@@ -3,7 +3,7 @@ permissions:
   contents: write
 on:
   #schedule:
-    #- cron: "11 16 * * *"
+    #- cron: "12 16 * * *"
   workflow_dispatch:
 jobs:
   run-script:
@@ -180,7 +180,7 @@ jobs:
           # 把根目录的good_xxx.txt也复制进dist根目录
           cp good_*.txt dist/ 2>/dev/null || true
 
-           # =========【新增：把py和sh脚本复制进dist】=========
+          # =========【新增：把py和sh脚本复制进dist】=========
           mkdir -p dist/py
           cp Shanxi_liantong1.py dist/py/
           cp Shanxi_liantong1.sh dist/py/
